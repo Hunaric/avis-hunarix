@@ -49,7 +49,7 @@
             {% csrf_token %}
 
             <div class="mb-4 text-center">
-                <label class="form-label d-block mb-2 fw-bold">Votre note globale :</label>
+                <label class="form-label d-block mb-2 fw-bold">Votre note globale pour Hunarix :</label>
                 <div class="star-rating d-flex justify-content-center">
                     <!-- 👇 On coche l'étoile si elle correspond à la note existante -->
                     <input type="radio" id="star5" name="note" value="5" {% if note_existante == 5 %}checked{% endif %} required />
@@ -70,9 +70,9 @@
             </div>
 
             <div class="mb-3">
-                <label for="commentaire" class="form-label">Votre commentaire (Optionnel) :</label>
+                <label for="commentaire" class="form-label">Votre avis et vos suggestions (Optionnel) :</label>
                 <!-- 👇 On pré-remplit le textarea avec l'ancien texte -->
-                <textarea class="form-control" id="commentaire" name="commentaire" rows="4" placeholder="Partagez votre expérience (facultatif)...">{{ commentaire_existant }}</textarea>
+                <textarea class="form-control" id="commentaire" name="commentaire" rows="4" placeholder="Gameplay, graphismes, difficulté, bugs rencontrés, idées d'amélioration... (facultatif)">{{ commentaire_existant }}</textarea>
             </div>
 
             <div class="d-grid gap-2">

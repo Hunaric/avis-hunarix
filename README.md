@@ -1,4 +1,13 @@
-# proj_vulgo_UCA
+# Avis Hunarix
+
+Site de recueil d'avis et de suggestions des testeurs du jeu
+[Hunarix](https://hunarix.fangnon.fr).
+
+Ce dépôt est un fork de
+[proj_vulgo_UCA](https://github.com/MagmusTop/proj_vulgo_UCA), conçu et
+développé par [MagmusTop](https://github.com/MagmusTop). Seuls les textes ont
+été adaptés au jeu ; le fonctionnement de l'application est celui du projet
+original.
 
 Application Django avec PostgreSQL, lancée avec Docker Compose.
 

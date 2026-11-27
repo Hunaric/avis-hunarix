@@ -43,7 +43,7 @@ ALLOWED_HOSTS = [
     if host.strip()
 ]
 CSRF_TRUSTED_ORIGINS = [
-    "https://"+os.getenv("cloudlflared"),
+    "https://" + os.getenv("cloudlflared", ""),
 ]
 
 # Application definition

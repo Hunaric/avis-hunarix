@@ -1,0 +1,27 @@
+# Secrets et variables locales
+.env
+.env.*
+
+# Déploiement VPS (privé)
+.deploy/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

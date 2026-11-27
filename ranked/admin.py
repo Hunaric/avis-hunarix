@@ -11,7 +11,7 @@ from .models.models import Comment, Visitor, Vote
 
 
 class DashboardAdminSite(AdminSite):
-    site_header = "IUT — Zone Commentaires"
+    site_header = "Hunarix — Avis des testeurs"
     site_title  = "Dashboard"
     index_title = "Tableau de bord"
 
